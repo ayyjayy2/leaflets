@@ -1,0 +1,27 @@
+rules_version = '2';
+
+// Leaflets Firestore rules. Each user can only touch their own document tree;
+// the usernames index is world-readable so uniqueness checks and username→email
+// sign-in work before a user is authenticated (note: this exposes the email
+// tied to a username — acceptable for this app, tighten later if needed).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+      match /{document=**} {
+        allow read, write: if isOwner(uid);
+      }
+    }
+
+    match /usernames/{name} {
+      allow read: if true;
+      allow create: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && !exists(/databases/$(database)/documents/usernames/$(name));
+      allow update, delete: if false;
+    }
+  }
+}

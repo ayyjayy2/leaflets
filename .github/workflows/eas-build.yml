@@ -1,0 +1,47 @@
+name: EAS Build
+
+# Manual, on-demand native builds via Expo Application Services.
+# Prerequisites before the first run:
+#   1. Create a free Expo account: https://expo.dev
+#   2. `npx eas init` locally (writes a projectId into app.json)
+#   3. Create an access token at https://expo.dev/settings/access-tokens
+#   4. Add it as a repo secret named EXPO_TOKEN (Settings → Secrets → Actions)
+# iOS store/device builds additionally need an Apple Developer account.
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: Platform to build
+        type: choice
+        options: [android, ios, all]
+        default: android
+      profile:
+        description: EAS build profile
+        type: choice
+        options: [preview, development, production]
+        default: preview
+
+jobs:
+  build:
+    name: EAS Build (${{ inputs.platform }} / ${{ inputs.profile }})
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Set up EAS
+        uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Build
+        run: eas build --platform ${{ inputs.platform }} --profile ${{ inputs.profile }} --non-interactive --no-wait

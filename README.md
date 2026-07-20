@@ -1,56 +1,61 @@
-# Welcome to your Expo app 👋
+# 🌿 Leaflets
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A botanical-journal mobile app for a growing houseplant collection. Every plant
+tile is a **living thumbnail** — it shows the most recent dated journal photo, so
+the whole app doubles as a growth timeline. iPhone-first (built with Expo /
+React Native), Android from the same codebase.
 
-## Get started
+Built on the **Organic** design system: a cream-and-sand ground with terracotta
+and sage accents, Caprasimo display headings over Figtree, generous radii and
+soft shapes.
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- **Today** — care tasks computed from each plant's schedule (overdue, due, done), aware of soil vs water-rooting care
+- **My Plants** — living-thumbnail grid grouped by collection
+- **Plant detail** — Journal timeline · Care schedule · catalog Facts
+- **Add entry** — photo / note / log a watering
+- **Add a plant** — pick from the Leaf Catalog or create a custom plant
+- Cloud sync via Firebase (Auth + Firestore + Storage), with an offline local fallback
 
-2. Start the app
+## Stack
 
-   ```bash
-   npx expo start
-   ```
+- [Expo](https://expo.dev) (SDK 57) + Expo Router + TypeScript
+- Firebase JS SDK — Auth (email/password), Firestore, Storage
+- lucide-react-native icons · expo-google-fonts (Caprasimo, Figtree)
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Getting started
 
 ```bash
-npm run reset-project
+npm install
+npx expo start        # press i for iOS, or scan the QR in Expo Go
+npx expo start --web  # run in the browser
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Without Firebase config the app runs on an on-device store seeded with a starter
+collection. To enable cloud sync, follow **[FIREBASE_SETUP.md](./FIREBASE_SETUP.md)**
+and fill in `.env` (see `.env.example`).
 
-### Other setup steps
+## Architecture
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Screens are backend-agnostic and talk to a single `Store`
+(`src/data/store.tsx`). Persistence sits behind a pluggable `Backend`:
 
-## Learn more
+- `localBackend.ts` — AsyncStorage, offline, no config
+- `firebaseBackend.ts` — Firebase Auth + Firestore + Storage
 
-To learn more about developing your project with Expo, look at the following resources:
+`store.tsx` selects Firebase when `.env` is configured, otherwise local.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+users/{uid}                  → { username, email, groups[], createdAt }
+users/{uid}/plants/{plantId} → full plant doc (journal kept as an array)
+usernames/{usernameLower}    → { uid, email }   (uniqueness + username login)
+```
 
-## Join the community
+The plant catalog is static reference data bundled in the app.
 
-Join our community of developers creating universal apps.
+## CI / builds
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **CI** (`.github/workflows/ci.yml`) — typecheck + expo-doctor on every push/PR.
+- **EAS Build** (`.github/workflows/eas-build.yml`) — manual native builds; needs an
+  Expo account and an `EXPO_TOKEN` repo secret (see the workflow header).

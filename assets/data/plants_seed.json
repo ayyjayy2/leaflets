@@ -1,0 +1,510 @@
+{
+  "_comment": "Exported from Layn's plant journal. Watering schedules are journal-derived starting points (editable). Dates ISO. tagColor per plant. careMode: 'soil' or 'water-rooting'.",
+  "exportedFor": "Layn's Leaf Journal app",
+  "groups": [
+    {
+      "id": "albo",
+      "name": "Albos",
+      "order": 1
+    },
+    {
+      "id": "thai",
+      "name": "Thai Constellation",
+      "order": 2
+    },
+    {
+      "id": "regular",
+      "name": "Regular Deliciosas",
+      "order": 3
+    },
+    {
+      "id": "garden",
+      "name": "The Garden",
+      "order": 4
+    }
+  ],
+  "catalog": [
+    {
+      "id": "cat-albo",
+      "commonName": "Monstera Albo",
+      "scientificName": "Monstera deliciosa",
+      "cultivar": "Albo Variegata",
+      "category": "Aroid",
+      "facts": {
+        "origin": "Central America (variegated cultivar)",
+        "light": "Bright indirect",
+        "water": "Keep lightly moist, not soggy",
+        "humidity": "60%+",
+        "toxicity": "Toxic to pets if ingested",
+        "funFact": "White sections have no chlorophyll, so they can't photosynthesize and are fragile.",
+        "defaultWateringIntervalDays": 7
+      }
+    },
+    {
+      "id": "cat-thai",
+      "commonName": "Thai Constellation",
+      "scientificName": "Monstera deliciosa",
+      "cultivar": "Thai Constellation",
+      "category": "Aroid",
+      "facts": {
+        "origin": "Tissue-culture cultivar (Thailand)",
+        "light": "Bright indirect",
+        "water": "Let dry more between waterings; bottom-water",
+        "humidity": "60%+",
+        "toxicity": "Toxic to pets if ingested",
+        "funFact": "Stable creamy variegation speckled through every leaf; slow grower.",
+        "defaultWateringIntervalDays": 12
+      }
+    },
+    {
+      "id": "cat-deliciosa",
+      "commonName": "Monstera Deliciosa",
+      "scientificName": "Monstera deliciosa",
+      "cultivar": null,
+      "category": "Aroid",
+      "facts": {
+        "origin": "Southern Mexico to Panama",
+        "light": "Bright indirect (bright shade outdoors)",
+        "water": "Water when top inch dries",
+        "humidity": "Average+",
+        "toxicity": "Toxic to pets if ingested",
+        "funFact": "Fenestrations (leaf holes) develop as the plant matures and climbs.",
+        "defaultWateringIntervalDays": 7
+      }
+    },
+    {
+      "id": "cat-oregano",
+      "commonName": "Oregano",
+      "scientificName": "Origanum vulgare",
+      "cultivar": null,
+      "category": "Herb",
+      "facts": {
+        "origin": "Mediterranean",
+        "light": "Full sun",
+        "water": "Let dry slightly between waterings",
+        "humidity": "Average",
+        "toxicity": "Non-toxic / culinary",
+        "funFact": "Flavor peaks just before flowering.",
+        "defaultWateringIntervalDays": 4
+      }
+    },
+    {
+      "id": "cat-tomato",
+      "commonName": "Tomato (Early Girl)",
+      "scientificName": "Solanum lycopersicum",
+      "cultivar": "Early Girl",
+      "category": "Vegetable",
+      "facts": {
+        "origin": "Cultivated hybrid",
+        "light": "Full sun",
+        "water": "Even, consistent moisture",
+        "humidity": "Average",
+        "toxicity": "Fruit edible; foliage toxic",
+        "funFact": "Indeterminate — keeps growing and fruiting until frost.",
+        "defaultWateringIntervalDays": 2
+      }
+    }
+  ],
+  "plants": [
+    {
+      "id": "mama",
+      "catalogEntryId": "cat-albo",
+      "nickname": "Mama (#1)",
+      "species": "Monstera deliciosa",
+      "cultivar": "Albo Variegata",
+      "groupId": "albo",
+      "tagColor": "#6E8B72",
+      "acquiredDate": "2026-05-25",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Keep lightly moist, not soggy",
+        "wateringIntervalDays": 7,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "60%+ (keep up for white sections)",
+        "notes": "The larger albo mother, a ~$15 rescue. Firm brown papery base scarring is old cosmetic damage, not rot. Source of every cutting."
+      },
+      "journal": [
+        {
+          "date": "2026-05-25",
+          "note": "Came home — ~$15 rescue, heavy variegation but many crispy/browned leaves."
+        },
+        {
+          "date": "2026-05-29",
+          "note": "Cut two cuttings off her, each separately, and set them to root in water (→ props #1 & #2)."
+        },
+        {
+          "date": "2026-07-11",
+          "note": "First new leaf fully open: ~3.5\" x 7\". Next leaf still furled ~4.125\". Base firm, old scarring only."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "Furled leaf made big overnight progress — taller and starting to loosen."
+        },
+        {
+          "date": "2026-07-13",
+          "note": "Furled leaf now up on a long petiole and beginning to unroll at the tip — unfurling underway."
+        }
+      ]
+    },
+    {
+      "id": "lilmama",
+      "catalogEntryId": "cat-albo",
+      "nickname": "Lil Mama (#2)",
+      "species": "Monstera deliciosa",
+      "cultivar": "Albo Variegata",
+      "groupId": "albo",
+      "tagColor": "#4F8A8B",
+      "acquiredDate": "2026-05-29",
+      "location": "Windowsill",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Keep lightly moist, not soggy",
+        "wateringIntervalDays": 7,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "60%+",
+        "notes": "The smaller albo mother, a ~$30 Facebook Marketplace starter (not off Mama). All leaves on the smaller side; growing steadily."
+      },
+      "journal": [
+        {
+          "date": "2026-05-29",
+          "note": "Came home — small Facebook starter, ~$30. All leaves on the smaller side."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "Growing well: far-right leaf has grown since May and a new leaf is emerging."
+        }
+      ]
+    },
+    {
+      "id": "prop1",
+      "catalogEntryId": "cat-albo",
+      "nickname": "Prop #1 (marbled)",
+      "species": "Monstera deliciosa",
+      "cultivar": "Albo Variegata",
+      "groupId": "albo",
+      "tagColor": "#7C9CB0",
+      "acquiredDate": "2026-05-29",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Keep lightly moist (recovering from transplant shock)",
+        "wateringIntervalDays": 6,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "High (dome helps)",
+        "notes": "Marbled half-white cutting off Mama. Rooted in water, potted, hit transplant shock; sprout recently inching forward again. No fertilizer until new growth."
+      },
+      "journal": [
+        {
+          "date": "2026-05-29",
+          "note": "Cut off Mama (separately from prop #2) and set to root in water."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "Rooted, pushed a sprout, then paused with transplant shock. Recently lengthening slightly again."
+        }
+      ]
+    },
+    {
+      "id": "prop2",
+      "catalogEntryId": "cat-albo",
+      "nickname": "Prop #2 (half-moon)",
+      "species": "Monstera deliciosa",
+      "cultivar": "Albo Variegata",
+      "groupId": "albo",
+      "tagColor": "#7C9CB0",
+      "acquiredDate": "2026-05-29",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Keep lightly moist (recovering from transplant shock)",
+        "wateringIntervalDays": 6,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "High (dome helps)",
+        "notes": "Clean half-moon cutting off Mama (one side green, one white). Potted and holding well, growth point emerging at the base."
+      },
+      "journal": [
+        {
+          "date": "2026-05-29",
+          "note": "Cut off Mama (separately from prop #1) and set to root in water."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "Potted and holding well, with a small growth point emerging at the base."
+        }
+      ]
+    },
+    {
+      "id": "thai",
+      "catalogEntryId": "cat-thai",
+      "nickname": "Thai Constellation",
+      "species": "Monstera deliciosa",
+      "cultivar": "Thai Constellation",
+      "groupId": "thai",
+      "tagColor": "#B58A5E",
+      "acquiredDate": "2026-05-29",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Bottom-water; let top 2\" dry fully first",
+        "wateringIntervalDays": 12,
+        "lastWatered": null,
+        "light": "Bright indirect (warmth >68F)",
+        "humidity": "60%+",
+        "notes": "Speckled cream variegation. Had soft brown corners from a little overwatering; switched to bottom-watering and drying out more. Slow grower, 2-4 leaves/yr."
+      },
+      "journal": [
+        {
+          "date": "2026-05-29",
+          "note": "Came home — large leaves, beautiful marbling."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "Soft brown corners near white sections. Soil barely damp, pot has holes, no stem rot. Switched to bottom-watering, letting it dry more."
+        }
+      ]
+    },
+    {
+      "id": "reg1",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #1",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "",
+      "care": {
+        "careMode": "water-rooting",
+        "wateringMethod": "Refresh water",
+        "wateringIntervalDays": 3,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "Average",
+        "notes": "Healthier of two green cuttings rooting in one glass; already pushing a new leaf. Pot up once roots ~2\"."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Healthier of the two regular cuttings, sharing a glass with #2. Already pushing a new leaf."
+        }
+      ]
+    },
+    {
+      "id": "reg2",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #2",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "",
+      "care": {
+        "careMode": "water-rooting",
+        "wateringMethod": "Refresh water",
+        "wateringIntervalDays": 3,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "Average",
+        "notes": "Second green cutting in the shared glass; node with roots developing. Pot up once roots ~2\"."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Second regular cutting, sharing a glass with #1. Node with roots developing."
+        }
+      ]
+    },
+    {
+      "id": "reg3",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #3",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Water when top inch dries; recovering from sunburn",
+        "wateringIntervalDays": 7,
+        "lastWatered": null,
+        "light": "Bright indirect (moved out of direct sun)",
+        "humidity": "Average",
+        "notes": "Recovering from sun damage — brown scorch patches (permanent but cosmetic, won't spread). Pushing a new furled leaf. Moved to bright indirect."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Recovering from sun damage (brown scorch on big leaf). Pushing a new furled leaf. Moved to bright indirect."
+        }
+      ]
+    },
+    {
+      "id": "reg4",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #4",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Water when top inch dries",
+        "wateringIntervalDays": 7,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "Average",
+        "notes": "Healthy new green leaf. One stopped/partial stem (topped or aborted) and the oldest leaf yellowing — both normal as long as the stem stays firm and only one old leaf yellows."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Healthy new leaf. One stalled partial stem and oldest leaf yellowing — normal if stem firm."
+        }
+      ]
+    },
+    {
+      "id": "reg5",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #5",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Water when top inch dries",
+        "wateringIntervalDays": 7,
+        "lastWatered": null,
+        "light": "Bright indirect",
+        "humidity": "Average",
+        "notes": "One big healthy leaf (torn edges are cosmetic) with a new furled leaf emerging at the base. Growing well."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Big healthy leaf (edges torn, cosmetic) with a new furled leaf emerging."
+        }
+      ]
+    },
+    {
+      "id": "reg6",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #6 (outdoor)",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "Outdoors",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Water when top inch dries; dries faster outdoors",
+        "wateringIntervalDays": 5,
+        "lastWatered": null,
+        "light": "Bright shade outdoors (no direct midday sun)",
+        "humidity": "Outdoor",
+        "notes": "First of two outdoor chop-and-prop pots. Chopped node section pushing a bright lime-green leaf (~hand-sized) plus a node sprout. Keep in bright shade to avoid sunburn."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Chopped node section pushing a bright new leaf + a node sprout. Keep in bright shade outdoors."
+        }
+      ]
+    },
+    {
+      "id": "reg7",
+      "catalogEntryId": "cat-deliciosa",
+      "nickname": "Deliciosa #7 (outdoor)",
+      "species": "Monstera deliciosa",
+      "cultivar": null,
+      "groupId": "regular",
+      "tagColor": "#3E7D5A",
+      "acquiredDate": "2026-07-12",
+      "location": "Outdoors",
+      "care": {
+        "careMode": "soil",
+        "wateringMethod": "Water when top inch dries; dries faster outdoors",
+        "wateringIntervalDays": 5,
+        "lastWatered": null,
+        "light": "Bright shade outdoors (no direct midday sun)",
+        "humidity": "Outdoor",
+        "notes": "Second outdoor chop-and-prop, further along — three leaves off a chopped node section, with a fresh lighter top leaf. Rooted well."
+      },
+      "journal": [
+        {
+          "date": "2026-07-12",
+          "note": "Further along than #6: three leaves off a chopped node section, fresh lighter top leaf."
+        }
+      ]
+    },
+    {
+      "id": "oregano",
+      "catalogEntryId": "cat-oregano",
+      "nickname": "Oregano",
+      "species": "Origanum vulgare",
+      "cultivar": null,
+      "groupId": "garden",
+      "tagColor": "#8FA05A",
+      "acquiredDate": "2026-07-11",
+      "location": "Windowsill",
+      "care": {
+        "careMode": "water-rooting",
+        "wateringMethod": "Refresh water",
+        "wateringIntervalDays": 3,
+        "lastWatered": null,
+        "light": "Full sun",
+        "humidity": "Average",
+        "notes": "Two batches rooting in water: original 2 non-flowering cuttings (amber bottle) + de-flowered flowering-stem cuttings (clear jar). Pot up once roots ~1\"."
+      },
+      "journal": [
+        {
+          "date": "2026-07-11",
+          "note": "Two non-flowering cuttings set to root in water."
+        },
+        {
+          "date": "2026-07-12",
+          "note": "De-flowered flowering-stem cuttings (clear jar) throwing roots; original pair in amber bottle."
+        }
+      ]
+    },
+    {
+      "id": "tomato",
+      "catalogEntryId": "cat-tomato",
+      "nickname": "Tomato — Early Girl",
+      "species": "Solanum lycopersicum",
+      "cultivar": "Early Girl",
+      "groupId": "garden",
+      "tagColor": "#B0614B",
+      "acquiredDate": "2026-07-11",
+      "location": "Raised bed / cuttings in jar",
+      "care": {
+        "careMode": "water-rooting",
+        "wateringMethod": "Refresh rainwater",
+        "wateringIntervalDays": 3,
+        "lastWatered": null,
+        "light": "Full sun",
+        "humidity": "Average",
+        "notes": "Indeterminate. Pruned hard for production and fed; healthiest cuttings rooting in rainwater. Baby fruit pinched off the cutting."
+      },
+      "journal": [
+        {
+          "date": "2026-07-11",
+          "note": "Pruned hard, fed, set healthiest cuttings to root in rainwater. Pinched baby fruit off the long cutting."
+        }
+      ]
+    }
+  ]
+}
